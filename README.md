@@ -7,9 +7,6 @@ ApexMotion Global Manufacturing Ltd. manufactures components for electric vehicl
 ## Bussines problem
 Over a single year, supply disruptions cost the company nearly **US$18 million** in production delays, expedited freight, penalties, rescheduling, and lost revenue, stemming from issues that were either detected too late or required slow, manual investigation. This operational vulnerability highlights the high stakes of the company's upstream blind spot: a fire at a sub-tier facility from which ApexMotion has never directly purchased goods can bring one of its own plants to a complete standstill, leaving almost no margin to react.
 
-En los años recientes ApexMotion sufrió varias interrupciones de suministro que se detectaron demasiado tarde o se investigaron de forma manual, el impacto de negocio combinado —retrasos de producción, fletes urgentes (premium), penalizaciones contractuales, replanificación e ingresos perdidos— se estimó en aproximadamente US$18 millones. Ellos no consideran que los datos sean el problema, si no que tienen problema al conectar sus datos, comprender las dependencias ocultas entre proveedores, identificar los riesgos emergentes con suficiente anticipación y ayudar a nuestros equipos a decidir qué hacer antes de que la producción se vea afectada
-
-
 ## System description 
 The objective of this initiative is to proactively identify which supplier is likely to disrupt production within the next 7 to 30 days. Beyond early detection, the solution must provide an evidence-backed justification explaining why the disruption is expected, pinpoint the exact manufacturing plants, products, and customer commitments at risk, and recommend actionable mitigation measures. All this information must be linked to the eight systems in use (ERP, procurement, contract repository, supplier quality, TMS and logistics, WMS and inventory, external data sources, and email), along with the evidence they provide to answer those questions.
 
